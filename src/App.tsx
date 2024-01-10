@@ -1,6 +1,6 @@
 import React from 'react';
 import './App.css';
-import { Box, Tabs, Tab } from '@mui/material';
+import { Box, Tabs, Tab, Grid } from '@mui/material';
 import Typography from '@mui/material/Typography';
 
 interface TabPanelProps {
@@ -44,32 +44,38 @@ export function App() {
   };
 
   return (
-    <Box sx={{ width: '100%' }}>
-      <Box sx={{ borderBottom: 1, borderColor: 'divider' }}>
-        <Tabs
-          value={value}
-          onChange={handleChange}
-          aria-label='basic tabs example'
-        >
-          <Tab label='My Journey' {...a11yProps(0)} />
-          <Tab label='My Goal' {...a11yProps(1)} />
-          <Tab label='My Work' {...a11yProps(2)} />
-          <Tab label='Contact Me' {...a11yProps(3)} />
-        </Tabs>
+    <>
+      <Box display='flex'>
+        <Box m='auto'>
+          <Tabs
+            value={value}
+            onChange={handleChange}
+            aria-label='basic tabs example'
+          >
+            <Tab label='My Journey' {...a11yProps(0)} />
+            <Tab label='My Goal' {...a11yProps(1)} />
+            <Tab label='My Work' {...a11yProps(2)} />
+            <Tab label='Contact Me' {...a11yProps(3)} />
+          </Tabs>
+        </Box>
       </Box>
-      <CustomTabPanel value={value} index={0}>
-        My Journey
-      </CustomTabPanel>
-      <CustomTabPanel value={value} index={1}>
-        My Goal
-      </CustomTabPanel>
-      <CustomTabPanel value={value} index={2}>
-        My Work
-      </CustomTabPanel>
-      <CustomTabPanel value={value} index={3}>
-        Contact Me
-      </CustomTabPanel>
-    </Box>
+      <Box display='flex'>
+        <Box m='auto'>
+          <CustomTabPanel value={value} index={0}>
+            My Journey
+          </CustomTabPanel>
+          <CustomTabPanel value={value} index={1}>
+            My Goal
+          </CustomTabPanel>
+          <CustomTabPanel value={value} index={2}>
+            My Work
+          </CustomTabPanel>
+          <CustomTabPanel value={value} index={3}>
+            Contact Me
+          </CustomTabPanel>
+        </Box>
+      </Box>
+    </>
   );
 }
 
