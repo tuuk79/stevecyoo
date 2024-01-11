@@ -1,7 +1,8 @@
 import React from 'react';
 import './App.css';
-import { Box, Tabs, Tab, Grid } from '@mui/material';
+import { Box, Tabs, Tab, Paper, Badge } from '@mui/material';
 import Typography from '@mui/material/Typography';
+import CircleIcon from '@mui/icons-material/Circle';
 
 interface TabPanelProps {
   children?: React.ReactNode;
@@ -36,6 +37,10 @@ function a11yProps(index: number) {
   };
 }
 
+function ContactForm() {
+  return <>my contact form</>;
+}
+
 export function App() {
   const [value, setValue] = React.useState(0);
 
@@ -45,6 +50,16 @@ export function App() {
 
   return (
     <>
+      <Box display='flex'>
+        <Box m='auto'>
+          <img src='profile.png' alt='profile' style={{ width: 300 }} />
+        </Box>
+      </Box>
+      <Box display='flex'>
+        <Box m='auto'>
+          <Box sx={{ typography: 'h1' }}>Entrepreneur & Engineer</Box>
+        </Box>
+      </Box>
       <Box display='flex'>
         <Box m='auto'>
           <Tabs
@@ -71,7 +86,7 @@ export function App() {
             My Work
           </CustomTabPanel>
           <CustomTabPanel value={value} index={3}>
-            Contact Me
+            <ContactForm />
           </CustomTabPanel>
         </Box>
       </Box>
