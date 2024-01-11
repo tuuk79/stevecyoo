@@ -77,10 +77,14 @@ export function App() {
       <Box display='flex'>
         <Box m='auto'>
           <CustomTabPanel value={value} index={0}>
-            My Journey
+            I started in business operations after undergrad. Then, with no
+            programming experience, I created a software application that
+            automated a weekly operations report. This automated report saved 2
+            days of work for an analyst. It was at that moment I realized I
+            could have a career in software development.
           </CustomTabPanel>
           <CustomTabPanel value={value} index={1}>
-            My Goal
+            My mission is to help people understand the
           </CustomTabPanel>
           <CustomTabPanel value={value} index={2}>
             My Work
