@@ -8,6 +8,15 @@ const skills = [
   ["Cloud", ["AWS", "Azure"]],
 ] as const;
 
+const projects = [
+  {
+    name: "Sample LOS",
+    description:
+      "A loan origination system demo with a Kanban-style loan pipeline (Application through Funded), loan detail pages, new-application entry and resettable sample data. All people and loans are fictional.",
+    href: "https://sample-los-app.vercel.app/",
+  },
+];
+
 export default function Home() {
   return (
     <>
@@ -40,6 +49,21 @@ export default function Home() {
             {domains.map((name) => (
               <li className="card" key={name}>
                 <h3>{name}</h3>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section id="projects" className="wrap">
+          <h2>Portfolio projects</h2>
+          <ul className="grid">
+            {projects.map((project) => (
+              <li className="card" key={project.name}>
+                <h3>{project.name}</h3>
+                <p>{project.description}</p>
+                <a href={project.href} target="_blank" rel="noopener noreferrer">
+                  View live demo<span className="visually-hidden"> of {project.name} (opens in a new tab)</span> →
+                </a>
               </li>
             ))}
           </ul>

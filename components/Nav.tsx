@@ -5,6 +5,7 @@ import { useState } from "react";
 const links = [
   ["about", "About"],
   ["experience", "Experience"],
+  ["projects", "Projects"],
   ["skills", "Skills"],
   ["contact", "Contact"],
 ];
